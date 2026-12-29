@@ -1,1 +1,5 @@
-{ "version": 9 }
+{
+  "version": 10,
+  "pck": "https://github.com/omor1234567890111-svg/update.json/releases/download/v10/update.pck",
+  "notes": "শিল্ড এখন সময় ধরে চলবে, নীল দেয়াল সরানো হয়েছে"
+}
